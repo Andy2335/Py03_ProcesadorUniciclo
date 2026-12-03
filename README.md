@@ -168,9 +168,3 @@ Los totales representan los casos o filas documentados en las matrices, no el n�
 - Harris, S. L. y Harris, D., *Digital Design and Computer Architecture: RISC-V Edition*, Morgan Kaufmann, 2021.
 - IEEE Std 1800-2023, *IEEE Standard for SystemVerilog — Unified Hardware Design, Specification, and Verification Language*.
 - Instituto Tecnológico de Costa Rica, guías del proyecto final EL-3310, capítulos 2 y 3, 2026.
-
-### Notas de documentación
-
-- La Tabla 4 contiene dos filas identificadas como T-42; la segunda corresponde por secuencia a T-43. Se mantienen las 62 filas contabilizadas, sin añadir ni eliminar pruebas.
-- El párrafo de multiplexores de la pág. 12 intercambia las denominaciones ALU Src MUX y Result Src MUX. En este README se utilizan las funciones coherentes con el datapath de la Figura 1, la tabla de control de la pág. 8 y la prueba del MUX 3:1 de la pág. 16.
-- No se presupone una estructura de carpetas, un simulador específico ni una licencia de distribución, porque el PDF no los establece. Las instrucciones de simulación son orientaciones para reproducir el proyecto con sus archivos originales.
